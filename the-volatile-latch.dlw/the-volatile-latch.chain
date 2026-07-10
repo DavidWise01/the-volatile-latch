@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1207
+slug  : the-volatile-latch
+seal  : 7fc63ae3947bc423a40ebb4e694443b2dde013c0f94981a917bd8386db31d76d
+prev  : f26dcc0ac68d0d8141c11463544f14132aa80c4cea57f71c86901ae26a2ddfcd
+link  : 120f68a7c0e0b9d2819635bf4d151d5e991d351cffa51a72b8e71a28d1b54a62
+head  : 120f68a7c0e0b9d2819635bf4d151d5e991d351cffa51a72b8e71a28d1b54a62
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
